@@ -3,7 +3,7 @@ This Plugin is made for sending notifications **by the Admins** to all Project M
   
 ## Broadcast Messages can be sent 
 <img src="https://imgur.com/hhqfJyH.png" alt="screenshot"  width="300" align="right">  
-* as Web-Popup (shown in Browser at first visit to a Project after Message has been sent), it will pop up until Expration Date Sender has choosed <br>  
+* as Web-Popup (shown in Browser at first visit to a Project after Message has been sent), it will pop up until Expiration Date Sender has selected <br>  
 * by E-Mail <br>   
   
 You send the Broadcast Message via  
